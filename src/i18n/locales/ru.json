@@ -1,0 +1,271 @@
+{
+    "home": {
+        "title": "ТВОЯ ИГРА",
+        "subtitle": "Готовы проверить свои знания?",
+        "imageAlt": "Петр Кулешов",
+        "startGame": "Играть сейчас",
+        "stats": {
+            "themesLabel": "Доступно",
+            "themes": "15 тем",
+            "questionsLabel": "База",
+            "questions": "300 вопросов"
+        }
+    },
+    "reg": {
+        "playerCount": {
+            "label": "Количество игроков",
+            "suffix": "игр.",
+            "added": "Добавлено {{current}} из {{max}} игроков",
+            "lockedError": "Нельзя уменьшить — уже добавлено {{count}} игроков"
+        },
+        "title": "Регистрация",
+        "playerLabel": "Игрок",
+        "playerNumber": "№{{number}}",
+        "namePlaceholder": "Имя",
+        "nameLabel": "Введите свое имя",
+        "yourKey": "Ваша клавиша - ",
+        "pressToAnswer": ", нажмите её, когда захотите ответить",
+        "changeKey": "чтобы сменить клавишу, нажмите",
+        "letterKey": "[буква]",
+        "addPlayer": "Добавить игрока",
+        "exit": "Выйти",
+        "startGame": "Начать игру",
+        "errors": {
+            "keyTaken": "Эта клавиша уже занята другим игроком!",
+            "nameLength": "Имя должно быть от 1 до 20 символов!",
+            "minPlayers": "Добавьте хотя бы двух игроков!",
+            "invalidNumber": "Введите корректное число"
+        }
+    },
+    "round": {
+        "first": "Первый",
+        "second": "Второй",
+        "final": "Финальный",
+        "round": "раунд",
+        "catInBag": "Кот в мешке",
+        "auction": "Аукцион",
+        "for": "за",
+        "player": "Игрок",
+        "chooseQuestion": "выберите вопрос! Нажмите на него или выберите стрелками и клавишей Enter",
+        "devMode": {
+            "catInBag": "- кот в мешке",
+            "auction": "- аукцион",
+            "toResults": "К итогам"
+        }
+    },
+    "question": {
+        "answering": "Отвечает",
+        "pressKey": "Нажмите на свою клавишу чтобы ответить!",
+        "answerPlaceholder": "Введите ваш ответ",
+        "submit": "Ответить",
+        "devAnswer": "Ответ:",
+        "catTheme": "ТЕМА:",
+        "errors": {
+            "emptyAnswer": "Пожалуйста, введите ответ перед отправкой.",
+            "wrongAnswer": "Неправильный ответ!"
+        },
+        "info": {
+            "timeUp": "Время вышло!",
+            "answerAccepted": "Ваш ответ принят!"
+        }
+    },
+    "final": {
+        "title": "Финальный раунд",
+        "finaleTitle": "Финал",
+        "playing": "Играет:",
+        "othersNoLook": "Остальным - не смотреть!",
+        "readyToPlay": "Готов играть!",
+        "completed": "Финал завершен!",
+        "correctAnswer": "Верный ответ:",
+        "toResults": "К результатам!"
+    },
+    "results": {
+        "title": "Результаты",
+        "subtitle": "Игра окончена. Поздравляем победителей!",
+        "place2": "2 Место",
+        "winner": "Победитель",
+        "place3": "3 Место",
+        "others": "Остальные участники",
+        "newGame": "Новая игра",
+        "home": "На главную"
+    },
+    "stats": {
+        "noGames": "Нет сыгранных игр",
+        "noGamesSubtitle": "Сыграйте первую игру, чтобы увидеть статистику",
+        "play": "Играть",
+        "title": "Статистика",
+        "home": "На главную",
+        "totalGames": "Всего игр",
+        "totalAnswers": "Ответов дано",
+        "highScore": "Рекорд очков",
+        "bestPlayer": "Лучший игрок",
+        "topPlayers": "Топ игроков",
+        "wins_one": "победа",
+        "wins_few": "победы",
+        "wins_many": "побед",
+        "history": "История игр",
+        "game": "Игра #{{number}}",
+        "winner": "Победитель:",
+        "points": "очков",
+        "accuracy": "% точность",
+        "mostValuable": "Самый ценный ответ:"
+    },
+    "alerts": {
+        "answer": {
+            "correct": "Правильно!",
+            "incorrect": "Неправильно",
+            "correctAnswer": "Правильный ответ:",
+            "player": "Игрок",
+            "continue": "Продолжить"
+        },
+        "auction": {
+            "title": "Аукцион",
+            "allInCounterError": "Чтобы перебить ва-банк, нужно поставить свой ва-банк",
+            "notEnoughPoints": "Недостаточно баллов для ставки",
+            "betTooHigh": "Ставка не может быть больше баланса",
+            "betTooLow": "Ставка должна быть больше текущей",
+            "allInOnly": "Ва-банк можно перебить только своим ва-банком",
+            "points": "Баллы:",
+            "leader": "Лидер",
+            "placeBet": "Ставка",
+            "allIn": "Ва-банк",
+            "betsReady": "Ставки готовы",
+            "notEnough": "У игроков недостаточно баллов для аукциона",
+            "skip": "Пропустить",
+            "answering": "Отвечает"
+        },
+        "catInBag": {
+            "title": "Кот в мешке!",
+            "subtitle": "Вопрос переходит другому игроку, тема:",
+            "playerPrompt": "Игрок {{name}},",
+            "chooseBet": "выберите ставку",
+            "choosePlayer": "выберите игрока, которому передать вопрос"
+        },
+        "finalBets": {
+            "minBetError": "Минимальная ставка - 1 балл",
+            "maxBetError": "Нельзя поставить больше, чем есть на счету ({{points}})",
+            "notEnoughFunds": "Недостаточно средств для увеличения ставки",
+            "betAccepted": "Ставка игрока {{name}} принята!",
+            "allMustConfirm": "Сначала все игроки должны подтвердить свои ставки!",
+            "title": "Финальный раунд",
+            "theme": "Тема:",
+            "only": "Только",
+            "playersCount_one": "{{count}} игрок",
+            "playersCount_few": "{{count}} игрока",
+            "playersCount_many": "{{count}} игроков",
+            "playersInFinal": "с положительным балансом в финале",
+            "noPlayers": "Нет активных игроков",
+            "makeBets": "Сделать ставки",
+            "betsTitle": "Финал: Ставки",
+            "finalTheme": "Тема финала:",
+            "secretBets": "Игроки делают секретные ставки по очереди",
+            "minMax": "Минимальная ставка: 1, максимальная: ваш баланс",
+            "balance": "Баланс:",
+            "add100Title": "+100 баллов",
+            "confirmTitle": "Подтвердить ставку",
+            "betConfirmed": "Ставка принята",
+            "openQuestions": "Открыть вопросы",
+            "waitingBets": "Ожидание ставок...",
+            "skipFinal": "Пропустить финал"
+        },
+        "gameStart": {
+            "title": "Твоя игра",
+            "subtitle": "Поехали!"
+        },
+        "noFinal": {
+            "title": "Финала не будет",
+            "subtitle": "Недостаточно игроков для проведения финального раунда.",
+            "toResults": "Перейти к результатам"
+        },
+        "roundEnd": {
+            "title": "Итоги раунда",
+            "leader": "Лидер",
+            "points": "очков",
+            "nextRound": "Следующий раунд",
+            "medalAlt": "Кот с медалью"
+        },
+        "timeout": {
+            "title": "Время вышло!",
+            "subtitle": "К сожалению, вы не успели ответить на этот вопрос.",
+            "correctAnswer": "Правильный ответ был:",
+            "next": "Дальше"
+        }
+    },
+    "layout": {
+        "restart": "Начать снова",
+        "stats": "Статистика",
+        "questions": "Редактор вопросов",
+        "language": "Язык",
+        "changeTheme": "Сменить тему"
+    },
+    "questionsEditor": {
+        "title": "Редактор вопросов",
+        "home": "На главную",
+        "createThemeTitle": "Создать новую тему",
+        "themeNameRu": "Название (RU)",
+        "themeNameEn": "Название (EN)",
+        "themeNameRuPlaceholder": "Например: История",
+        "themeNameEnPlaceholder": "Example: History",
+        "addTheme": "Добавить",
+        "sectionTitle": "Темы и вопросы",
+        "deleteThemeTitle": "Удалить тему?",
+        "deleteThemeDescription": "Это действие удалит тему \"{{name}}\" и все вопросы в ней.",
+        "deleteQuestionTitle": "Удалить вопрос?",
+        "deleteQuestionDescription": "Это действие безвозвратно удалит выбранный вопрос.",
+        "cancel": "Отмена",
+        "delete": "Удалить",
+        "save": "Сохранить",
+        "noThemes": "У вас пока нет ни одной темы. Создайте первую выше.",
+        "noQuestions": "Вопросов пока нет",
+        "questionRuPlaceholder": "Вопрос (RU)",
+        "questionEnPlaceholder": "Question (EN)",
+        "answerRuPlaceholder": "Ответ (RU)",
+        "answerEnPlaceholder": "Answer (EN)",
+        "costLabel": "Цена",
+        "costPlaceholder": "Цена",
+        "addQuestion": "Добавить вопрос",
+        "questionTextRuPlaceholder": "RU Текст",
+        "questionTextEnPlaceholder": "EN Text",
+        "questionAnswerRuPlaceholder": "RU Ответ",
+        "questionAnswerEnPlaceholder": "EN Answer",
+        "answerPrefix": "Ответ:",
+        "toastThemeCreated": "Тема создана",
+        "toastThemeUpdated": "Тема обновлена",
+        "toastThemeDeleted": "Тема удалена",
+        "toastQuestionAdded": "Вопрос добавлен",
+        "toastQuestionUpdated": "Вопрос обновлен",
+        "toastQuestionDeleted": "Вопрос удален",
+        "aliasesRuLabel": "Вариации (RU)",
+        "aliasesEnLabel": "Вариации (EN)",
+        "aliasesRuPlaceholder": "Вариация, через запятую",
+        "aliasesEnPlaceholder": "Variation, comma separated",
+        "aliasesHint": "Введите через запятую",
+        "setsLabel": "Наборы вопросов",
+        "newSet": "Новый набор",
+        "newSetButton": "Создать набор",
+        "exportSet": "Экспорт",
+        "importSet": "Импорт",
+        "toastImportFailed": "Ошибка импорта — неверный формат файла",
+        "toastImported": "Набор успешно загружен",
+        "toastExported": "Набор экспортирован",
+        "toastExportFailed": "Не удалось экспортировать набор",
+        "toastSetCreated": "Набор создан",
+        "toastSetSwitched": "Набор выбран",
+        "toastSetDeleted": "Набор удалён",
+        "deleteSetConfirm": "Удалить выбранный набор?",
+        "deleteSetButton": "Удалить набор",
+        "renameSetButton": "Переименовать",
+        "renameSetPrompt": "Введите новое имя набора",
+        "toastSetRenamed": "Набор переименован",
+        "toastNotEnoughQuestions": "В выбранном наборе недостаточно вопросов для игры",
+        "deleteSetConfirmTitle": "Удалить набор?",
+        "deleteSetConfirmDescription": "Это действие удалит набор «{{name}}» и все его темы. Это нельзя отменить."
+    },
+    "steps": {
+        "registration": "Регистрация игроков",
+        "firstRound": "Первый раунд",
+        "secondRound": "Второй раунд",
+        "finalRound": "Финальный раунд",
+        "results": "Результаты"
+    }
+}

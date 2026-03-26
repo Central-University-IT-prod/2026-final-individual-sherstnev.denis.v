@@ -1,0 +1,269 @@
+{
+    "home": {
+        "title": "YOUR GAME",
+        "subtitle": "Ready to test your knowledge?",
+        "imageAlt": "Game Host",
+        "startGame": "Play Now",
+        "stats": {
+            "themesLabel": "Available",
+            "themes": "15 themes",
+            "questionsLabel": "Database",
+            "questions": "300 questions"
+        }
+    },
+    "reg": {
+        "playerCount": {
+            "label": "Number of players",
+            "suffix": "pl.",
+            "added": "Added {{current}} of {{max}} players",
+            "lockedError": "Cannot reduce — {{count}} players already added"
+        },
+        "title": "Registration",
+        "playerLabel": "Player",
+        "playerNumber": "#{{number}}",
+        "namePlaceholder": "Name",
+        "nameLabel": "Enter your name",
+        "yourKey": "Your key - ",
+        "pressToAnswer": ", press it when you want to answer",
+        "changeKey": "to change the key, press",
+        "letterKey": "[letter]",
+        "addPlayer": "Add Player",
+        "exit": "Exit",
+        "startGame": "Start Game",
+        "errors": {
+            "keyTaken": "This key is already taken by another player!",
+            "nameLength": "Name must be between 1 and 20 characters!",
+            "minPlayers": "Please add at least two players!",
+            "invalidNumber": "Please enter a valid number"
+        }
+    },
+    "round": {
+        "first": "First",
+        "second": "Second",
+        "final": "Final",
+        "round": "Round",
+        "catInBag": "Cat in the Bag",
+        "auction": "Auction",
+        "for": "for",
+        "player": "Player",
+        "chooseQuestion": "choose a question! Click on it or select it with the arrow keys and the Enter key",
+        "devMode": {
+            "catInBag": "- cat in the bag",
+            "auction": "- auction",
+            "toResults": "To results"
+        }
+    },
+    "question": {
+        "answering": "Answering",
+        "pressKey": "Press your key to answer!",
+        "answerPlaceholder": "Enter your answer",
+        "submit": "Answer",
+        "devAnswer": "Answer:",
+        "catTheme": "THEME:",
+        "errors": {
+            "emptyAnswer": "Please enter an answer before submitting.",
+            "wrongAnswer": "Wrong answer!"
+        },
+        "info": {
+            "timeUp": "Time's up!",
+            "answerAccepted": "Your answer has been accepted!"
+        }
+    },
+    "final": {
+        "title": "Final Round",
+        "finaleTitle": "Final",
+        "playing": "Playing:",
+        "othersNoLook": "Others - don't peek!",
+        "readyToPlay": "Ready to play!",
+        "completed": "Final completed!",
+        "correctAnswer": "Correct answer:",
+        "toResults": "To results!"
+    },
+    "results": {
+        "title": "Results",
+        "subtitle": "Game over. Congratulations to the winners!",
+        "place2": "2nd Place",
+        "winner": "Winner",
+        "place3": "3rd Place",
+        "others": "Other participants",
+        "newGame": "New Game",
+        "home": "Home"
+    },
+    "stats": {
+        "noGames": "No games played",
+        "noGamesSubtitle": "Play your first game to see statistics",
+        "play": "Play",
+        "title": "Statistics",
+        "home": "Home",
+        "totalGames": "Total Games",
+        "totalAnswers": "Answers Given",
+        "highScore": "High Score",
+        "bestPlayer": "Best Player",
+        "topPlayers": "Top Players",
+        "wins_one": "win",
+        "wins_other": "wins",
+        "history": "Game History",
+        "game": "Game #{{number}}",
+        "winner": "Winner:",
+        "points": "points",
+        "accuracy": "% accuracy",
+        "mostValuable": "Most valuable answer:"
+    },
+    "alerts": {
+        "answer": {
+            "correct": "Correct!",
+            "incorrect": "Incorrect",
+            "correctAnswer": "Correct answer:",
+            "player": "Player",
+            "continue": "Continue"
+        },
+        "auction": {
+            "title": "Auction",
+            "allInCounterError": "To beat an all-in, you must go all-in yourself",
+            "notEnoughPoints": "Not enough points to place a bet",
+            "betTooHigh": "Bet cannot exceed your balance",
+            "betTooLow": "Bet must be higher than the current bet",
+            "allInOnly": "An all-in can only be beaten by another all-in",
+            "points": "Points:",
+            "leader": "Leader",
+            "placeBet": "Bet",
+            "allIn": "All In",
+            "betsReady": "Bets are ready",
+            "notEnough": "Players dont have enough points for the auction",
+            "skip": "Skip",
+            "answering": "Answering"
+        },
+        "catInBag": {
+            "title": "Cat in the Bag!",
+            "subtitle": "The question goes to another player, theme:",
+            "playerPrompt": "Player {{name}},",
+            "chooseBet": "choose a bet",
+            "choosePlayer": "choose the player to pass the question to"
+        },
+        "finalBets": {
+            "minBetError": "Minimum bet is 1 point",
+            "maxBetError": "You cannot bet more than your balance ({{points}})",
+            "notEnoughFunds": "Not enough funds to increase the bet",
+            "betAccepted": "{{name}}'s bet has been accepted!",
+            "allMustConfirm": "All players must confirm their bets first!",
+            "title": "Final Round",
+            "theme": "Theme:",
+            "only": "Only",
+            "playersCount_one": "{{count}} player",
+            "playersCount_other": "{{count}} players",
+            "playersInFinal": "with a positive balance in the final",
+            "noPlayers": "No active players",
+            "makeBets": "Place Bets",
+            "betsTitle": "Final: Bets",
+            "finalTheme": "Final theme:",
+            "secretBets": "Players place secret bets one at a time",
+            "minMax": "Minimum bet: 1, maximum: your balance",
+            "balance": "Balance:",
+            "add100Title": "+100 points",
+            "confirmTitle": "Confirm bet",
+            "betConfirmed": "Bet accepted",
+            "openQuestions": "Open Questions",
+            "waitingBets": "Waiting for bets...",
+            "skipFinal": "Skip final"
+        },
+        "gameStart": {
+            "title": "Your Game",
+            "subtitle": "Let's go!"
+        },
+        "noFinal": {
+            "title": "No Final",
+            "subtitle": "Not enough players for the final round.",
+            "toResults": "Go to results"
+        },
+        "roundEnd": {
+            "title": "Round Results",
+            "leader": "Leader",
+            "points": "points",
+            "nextRound": "Next Round",
+            "medalAlt": "Cat with a medal"
+        },
+        "timeout": {
+            "title": "Time's Up!",
+            "subtitle": "Unfortunately, you didn't have time to answer this question.",
+            "correctAnswer": "The correct answer was:",
+            "next": "Next"
+        }
+    },
+    "layout": {
+        "restart": "Restart",
+        "stats": "Statistics",
+        "questions": "Questions editor",
+        "language": "Language",
+        "changeTheme": "Change theme"
+    },
+    "questionsEditor": {
+        "title": "Questions editor",
+        "home": "Home",
+        "createThemeTitle": "Create New Theme",
+        "themeNameRu": "Name (RU)",
+        "themeNameEn": "Name (EN)",
+        "themeNameRuPlaceholder": "E.g.: History",
+        "themeNameEnPlaceholder": "Example: History",
+        "addTheme": "Add",
+        "sectionTitle": "Themes & Questions",
+        "deleteThemeTitle": "Delete theme?",
+        "deleteThemeDescription": "This will delete the theme \"{{name}}\" and all its questions.",
+        "deleteQuestionTitle": "Delete question?",
+        "deleteQuestionDescription": "This action will permanently delete the selected question.",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "save": "Save",
+        "noThemes": "You have no themes yet. Create the first one above.",
+        "noQuestions": "No questions yet",
+        "questionRuPlaceholder": "Question (RU)",
+        "questionEnPlaceholder": "Question (EN)",
+        "answerRuPlaceholder": "Answer (RU)",
+        "answerEnPlaceholder": "Answer (EN)",
+        "costLabel": "Cost",
+        "costPlaceholder": "Cost",
+        "addQuestion": "Add question",
+        "questionTextRuPlaceholder": "RU Text",
+        "questionTextEnPlaceholder": "EN Text",
+        "questionAnswerRuPlaceholder": "RU Answer",
+        "questionAnswerEnPlaceholder": "EN Answer",
+        "answerPrefix": "Answer:",
+        "toastThemeCreated": "Theme created",
+        "toastThemeUpdated": "Theme updated",
+        "toastThemeDeleted": "Theme deleted",
+        "toastQuestionAdded": "Question added",
+        "toastQuestionUpdated": "Question updated",
+        "toastQuestionDeleted": "Question deleted",
+        "aliasesRuLabel": "Variations (RU)",
+        "aliasesEnLabel": "Variations (EN)",
+        "aliasesRuPlaceholder": "Variation, comma separated",
+        "aliasesEnPlaceholder": "Variation, comma separated",
+        "aliasesHint": "Enter comma separated",
+        "setsLabel": "Sets of questions",
+        "newSet": "New set",
+        "newSetButton": "Create set",
+        "exportSet": "Export",
+        "importSet": "Import",
+        "toastImportFailed": "Import failed — invalid file format",
+        "toastImported": "Set imported successfully",
+        "toastExported": "Set exported",
+        "toastExportFailed": "Failed to export set",
+        "toastSetCreated": "Set created",
+        "toastSetSwitched": "Set selected",
+        "toastSetDeleted": "Set deleted",
+        "deleteSetConfirm": "Delete selected set?",
+        "deleteSetButton": "Delete set",
+        "renameSetButton": "Rename",
+        "renameSetPrompt": "Enter new set name",
+        "toastSetRenamed": "Set renamed",
+        "toastNotEnoughQuestions": "Selected set doesn't contain enough questions for a game",
+        "deleteSetConfirmTitle": "Delete set?",
+        "deleteSetConfirmDescription": "This will permanently delete the set «{{name}}» and all its themes."
+    },
+    "steps": {
+        "registration": "Player Registration",
+        "firstRound": "First Round",
+        "secondRound": "Second Round",
+        "finalRound": "Final Round",
+        "results": "Results"
+    }
+}
